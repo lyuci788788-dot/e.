@@ -3,6 +3,7 @@
 @import "tailwindcss";
 :root{
   --color-text-header: #134A45;
+  --color-white-text: #FFFFFF;
 }
 
 .header-text{
@@ -12,4 +13,12 @@ font-size: 16px;
 line-height: 28px;
 letter-spacing: 0.2px;
 color: var(--color-text-header);
+}
+
+.white-text{
+  font-family: 'Roboto';
+font-weight: 300;
+font-size: 16px;
+line-height: 24px;
+color: var(--color-white-text);
 }
